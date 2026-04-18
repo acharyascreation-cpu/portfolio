@@ -16,6 +16,10 @@ function Home() {
                 {
                     name: "web-design",
                     description: "designed a website using framer",
+                },
+                {
+                    name: "react portfolio",
+                    description: "developed a personal portfolio website using React",
                 }
             ],
             education: "Bachelor of Computer Application",
